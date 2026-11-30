@@ -260,5 +260,4 @@ My work focuses on **preserving and making accessible** ancient Semitic texts th
 
 ## 🛟 **Want to help so I can keep working on opensource stuff?**
 
-Buy me a coffee: <img width="161" height="130" alt="image" src="https://github.com/user-attachments/assets/f2a07774-3f72-4547-a10f-e14be1e1f6ae" />
-https://ko-fi.com/johnlockejrr
+Buy me a coffee: ☕ https://ko-fi.com/johnlockejrr
