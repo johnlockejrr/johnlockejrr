@@ -255,3 +255,9 @@ My work focuses on **preserving and making accessible** ancient Semitic texts th
 ---
 
 *"Language is the key to understanding culture, and AI is the key to processing language at scale. When we combine both, we unlock the wisdom of the ages."* 🚀📚🕊️
+
+---
+
+## **Want to help so I can keep working on opensource stuff?**
+
+Buy me a coffee: https://ko-fi.com/johnlockejrr
